@@ -1,0 +1,955 @@
+id,generator,lang,label,score,text
+b6fef1a1d2d4713c,DeepSeek-V4-Flash-0731,other,1,0.0257722166479435,"# Tactical_rebel.zip
+
+**最初由 Mosquito（3）于2007年9月23日15:01上传**  
+  
+皮肤：Mosquito  
+破解：Gmod4Ever  
+创意：Mosquito  
+十六进制编辑：Aeon  
+（哇，你可以对他进行模型操控！：v:）  
+我没有给防毒面具上皮肤，不清楚是谁做的。：v: 
+
+这个下载文件看起来像是**未打包的附加组件**。你可以将文件转换为附加组件，或者把压缩包里的文件夹与Garry's Mod文件夹中的对应文件夹合并。
+
+#### 转换为附加组件（推荐）
+
+最终目录结构应类似于：
+
+  * __steamapps
+    * __common
+      * __garrysmod
+        * __garrysmod
+          * __addons
+            * __Tactical_rebel**< \-- 创建此文件夹！**
+              * __例如
+              * __lua
+              * __maps
+              * __materials
+              * __models
+              * __其他
+
+
+
+#### 或者，合并文件夹（不推荐）
+
+这种方式在你不想要这些内容时难以移除。将压缩包中的任何文件夹与Garry's Mod文件夹中的对应文件夹合并。
+
+不知道Garry's Mod文件夹在哪里或如何解压zip文件？请查看更实用的安装提示。 
+
+  * __materials/
+    * __models/
+      * __gasmask/
+        * __tac_rbe/
+          * __citizen_sheet.vmt
+          * __citizen_sheet.vtf
+          * __citizen_sheet_normal.vtf
+          * __ct_sas.vmt
+          * __ct_sas.vtf
+          * __ct_sas_glass.vmt
+          * __ct_sas_glass_spec.vtf
+          * __ct_sas_normal.vtf
+          * __eric_facemap.vmt
+          * __eric_facemap.vtf
+  * __models/
+    * __Tactical_Rebel.dx80.vtx
+    * __Tactical_Rebel.dx90.vtx
+    * __Tactical_Rebel.mdl
+    * __Tactical_Rebel.phy
+    * __Tactical_Rebel.sw.vtx
+    * __Tactical_Rebel.vvd
+  * __says hi.jpg
+  * __Spawncode.txt</source>"
+4e7778ebadb9cbf9,Llama-3.1-70B-Instruct,en,1,0.0334226768764251,"## TO YOU, MY HEART.
+
+Oh, God of mercy, oh, God of goodness!   
+From the early dawn, I seek a meeting with you.   
+How my heart yearns in this barren land,   
+How my soul longs, stretching out to You!
+
+To You, my heart, to You, my voice,   
+Oh, great God, oh, holy God!   
+To You, I stretch out my hands,   
+Praying and sighing: ""Oh God, come!""
+
+Come and fill my soul with goodness,   
+Show me your salvation and mercy.   
+Fill my mouth with living praise –   
+My soul will no longer be empty.
+
+Hear me, God, heed my prayer,   
+And create a pure heart within me.   
+Quickly free me from my troubles,   
+And I will walk on the path of the living.
+
+I will always sing of your wonders,   
+Your name will always be on my lips.   
+To You, God, I lift up my soul,   
+So that I may see your power and glory!"
+27b84d027e77e775,Qwen2-72B-Instruct,other,1,0.0364039255893006,"### Top Servers
+
+de_dust2_2x2
+
+#### 
+
+STAR [Public] 18+
+
+Players: 10 / 32
+
+Map: de_dust2_2x2 
+
+IP: 46.174.52.69:27015 
+
+de_dust2_2x2
+
+#### 
+
+Omsk Public
+
+Players: 8 / 32
+
+Map: de_dust2_2x2 
+
+IP: 193.169.52.40:27015 
+
+de_dust2_2x2
+
+#### 
+
+Relaxing [18+] Cs 1.6
+
+Players: 9 / 32
+
+Map: de_dust2_2x2 
+
+IP: 37.230.137.202:27015 
+
+### Top 5 Best Maps
+
+de_dust2_2x2
+
+#### de_dust2_2x2
+
+It is currently on 79 servers, which is  
+17.25 % of all maps.
+
+de_dust2
+
+#### de_dust2
+
+It is currently on 74 servers, which is  
+16.16 % of all maps.
+
+$2000$
+
+#### $2000$
+
+It is currently on 13 servers, which is  
+2.84 % of all maps.
+
+de_inferno
+
+#### de_inferno
+
+It is currently on 10 servers, which is  
+2.18 % of all maps.
+
+awp_lego_2
+
+#### awp_lego_2
+
+It is currently on 9 servers, which is  
+1.97 % of all maps."
+5b2a05d89dddd3a9,Mistral-7B-Instruct-v0.3,other,1,0.037479186185825,"Race Results for Neal Wetherald
+----------
+
+| Place | Points | Name     | USAC #  | Time  | Bib | Team   |
+|-------|--------|----------|---------|------|----|--------|
+| 04/13/2002 - Spring Challenge Finals | Cross Country | JR | 17-18   |     |   |    |
+| 4 / 85 | - | Neal Wetherald | 188966 |       |  |    |
+| 05/19/2002 - South Eastern Regional Championship #1 | Cross Country | JR | 15-16   |     |   |    |
+| 4 / 85 | - | Neal Wetherald | 188966 |       |  |    |
+| 06/16/2002 - South Eastern Regional Championship #3 | Cross Country | JR | 15-16   |     |   |    |
+| 5 / 85 | - | Neal Wetherald | 188966 |       |  |    |
+| 07/21/2002 - South Eastern Regional Championship #4 | Cross Country | JR | 15-16   |     |   |    |
+| 5 / 85 | - | Neal Wetherald | 188966 |       |  |    |
+| 08/04/2002 - South Eastern Regional Championship #5 | Cross Country | JR | 15-16   |     |   |    |
+| 5 / 85 | - | Neal Wetherald | 188966 |       |  |    |
+| 11/24/2002 - Florida State Championship Series #7 | Cross Country | JR | 15-16   |     |   |    |
+| 6 / 85 | - | Neal Wetherald | 188966 |       |  |    |
+| 12/15/2002 - Florida State Championship Series #8 | Cross Country | JR | 15-16   |     |   |    |
+| 4 / 85 | - | Neal Wetherald | 188966 |       |  |    |
+| 02/16/2003 - Spring Challenge #2 | Cross Country | JR | 15-16   |     |   |    |
+| 4 / 85 | - | Neal Wetherald | 188966 |       |  |    |
+| 01/26/2003 - Spring Challenge #1 | Cross Country | JR | 15-16   |     |   |    |
+| 7 / 85 | - | Neal Wetherald | 188966 |       |  |    |
+| 03/23/2003 - Spring Challenge #3 | Cross Country | JR | 15-16   |     |   |    |
+| 6 / 85 | - | Neal Wetherald | 188966 |       |  |    |
+| 04/13/2003 - Spring Challenge #4 | Cross Country | JR | 15-16   |     |   |    |
+| 5 / 85 | - | Neal Wetherald | 188966 |       |  |    |
+| 04/27/2003 - Spring Challenge #5 | Cross Country | JR | 15-16   |     |   |    |
+| 6 / 85 | - | Neal Wetherald | 188966 |       |  |    |
+| 03/16/2003 - SE Regional Championship Series #1 | Cross Country | JR | 15-16   |     |   |    |
+| 13 / 85 | - | Neal Wetherald | 188966 |       |  |    |
+| 07/13/2003 - SE Regional Championship Series #5 | Cross Country | JR | 15-16   |     |   |    |
+| 10 / 85 | - | Neal Wetherald | 188966 |       |  |    |
+| 08/03/2003 - SE Regional Championship Series #6 | Cross Country | JR | 15-16   |     |   |    |
+| 9 / 85 | - | Neal Wetherald | 188966 |       |  |    |
+
+Results of races for Neal Wetherald, a 27-year-old racer from Vero Beach, FL, in cross country races from 2002 to 2003. The table shows place, points, name, USAC number, time, bib number, and team for each race."
+884a1a12b7964fe8,Qwen2-72B-Instruct,en,1,0.0380470539696459,"# August 11, 1986 - The annual celebration of military unit 03525, established in honor of the day the military unit was formed.
+
+### Memorial Dates
+
+* January 18, 2020
+
+#### On January 18, 1979, the combat team of the 53rd NIIIP MO (now the Plesetsk cosmodrome), from launch complex №43/3, launched a ""Molniya M / L"" carrier rocket, which placed the ""Molniya-3-11"" satellite into Earth orbit.
+
+The space vehicle of type ""Molniya-3"", was placed into an orbit with parameters: orbital period - 736 min.; minimum distance from the Earth's surface (at perigee) - 474 km; maximum distance from the Earth's surface (at apogee) - 40806 km. See more below.
+
+January | February | March | April | May | June | July | August | September | October | November | December | | **January 2020**  
+---|---|---|---|---|---|---|---|---|---|---|---|---  
+  
+Mon | Tue | Wed | Thu | Fri | Sat | Sun  
+---|---|---|---|---|---|---  
+30 | 31 | 1 | 2 | 3 | 4 | 5  
+6 | 7 | 8 | 9 | 10 | 11 | 12  
+13 | 14 | 15 | 16 | 17 | 18 | 19  
+20 | 21 | 22 | 23 | 24 | 25 | 26  
+27 | 28 | 29 | 30 | 31 | 1 | 2"
+bd4c321eb8746815,DeepSeek-V4-Flash-0731,en,1,0.0381126291113129,"# Faculties of Mining University
+
+## All Faculties of St. Petersburg Mining University
+
+  * from **260,000** / year Electromechanical Faculty
+
+FacultySt. PetersburgState
+
+## Electromechanical Faculty
+
+Fields of study: mining engineering; electric power and electrical engineering and 10 more fields
+
+Average passing score for budget 2020 from **66.7** points budget
+
+Average passing score for paid 2020 from **51.7** points paid
+
+Budget places 2020 **365** places budget
+
+Paid places 2020 **205** places budget
+
+Average passing score for budget in 2020 from **66.7**
+
+Average passing score for paid places in 2020 from **51.7**
+
+Number of budget places in 2020 **365**
+
+Number of paid places in 2020 **205**
+
+What is the average passing score
+
+30 study programs
+
+Bachelor's, Specialist's, Master's
+
+  * from **260,000** / year Oil and Gas Faculty
+
+FacultySt. PetersburgState
+
+## Oil and Gas Faculty
+
+Fields of study: oil and gas engineering; oil and gas equipment and technologies and 1 more field
+
+Average passing score for budget 2019 from **74.7** points budget
+
+Average passing score for paid 2019 from **50.7** points paid
+
+Budget places 2020 **310** places budget
+
+Paid places 2020 **152** places budget
+
+Average passing score for budget in 2019 from **74.7**
+
+Average passing score for paid places in 2019 from **50.7**
+
+Number of budget places in 2020 **310**
+
+Number of paid places in 2020 **152**
+
+What is the average passing score
+
+19 study programs
+
+Bachelor's, Specialist's, Master's
+
+  * from **260,000** / year Faculty of Mineral Processing
+
+FacultySt. PetersburgState
+
+## Faculty of Mineral Processing
+
+Fields of study: automation of technological processes and production; chemical engineering and 4 more fields
+
+Average passing score for budget 2019 from **68** points budget
+
+Average passing score for paid 2019 from **53.3** points paid
+
+Budget places 2020 **220** places budget
+
+Paid places 2020 **122** places budget
+
+Average passing score for budget in 2019 from **68**
+
+Average passing score for paid places in 2019 from **53.3**
+
+Number of budget places in 2020 **220**
+
+Number of paid places in 2020 **122**
+
+What is the average passing score
+
+22 study programs
+
+Bachelor's, Specialist's, Master's
+
+  * from **260,000** / year Economics Faculty
+
+FacultySt. PetersburgState
+
+## Economics Faculty
+
+Fields of study: management; economics and 4 more fields
+
+Average passing score for budget 2019 from **82.3** points budget
+
+Average passing score for paid 2019 from **51.7** points paid
+
+Budget places 2020 **112** places budget
+
+Paid places 2020 **170** places budget
+
+Average passing score for budget in 2019 from **82.3**
+
+Average passing score for paid places in 2019 from **51.7**
+
+Number of budget places in 2020 **112**
+
+Number of paid places in 2020 **170**
+
+What is the average passing score
+
+15 study programs
+
+Bachelor's, Specialist's, Master's
+
+  * from **260,000** / year Mining Faculty
+
+FacultySt. PetersburgState
+
+## Mining Faculty
+
+Fields of study: mining engineering; ecology and natural resource management and 1 more field
+
+Average passing score for budget 2019 from **67** points budget
+
+Average passing score for paid 2019 from **55** points paid
+
+Budget places 2020 **208** places budget
+
+Paid places 2020 **78** places budget
+
+Average passing score for budget in 2019 from **67**
+
+Average passing score for paid places in 2019 from **55**
+
+Number of budget places in 2020 **208**
+
+Number of paid places in 2020 **78**
+
+What is the average passing score
+
+10 study programs
+
+Bachelor's, Specialist's, Master's
+
+  * from **260,000** / year Civil Engineering Faculty
+
+FacultySt. PetersburgState
+
+## Civil Engineering Faculty
+
+Fields of study: mining engineering; construction and 4 more fields
+
+Average passing score for budget 2019 from **70.3** points budget
+
+Average passing score for paid 2019 from **48.7** points paid
+
+Budget places 2020 **251** places budget
+
+Paid places 2020 **155** places budget
+
+Average passing score for budget in 2019 from **70.3**
+
+Average passing score for paid places in 2019 from **48.7**
+
+Number of budget places in 2020 **251**
+
+Number of paid places in 2020 **155**
+
+What is the average passing score
+
+10 study programs
+
+Bachelor's, Specialist's, Master's
+
+  * from **260,000** / year Geological Prospecting Faculty
+
+FacultySt. PetersburgState
+
+## Geological Prospecting Faculty
+
+Fields of study: applied geology; geological exploration technology
+
+Average passing score for budget 2019 from **73.3** points budget
+
+Average passing score for paid 2019 from **58.7** points paid
+
+Budget places 2020 **145** places budget
+
+Paid places 2020 **43** places budget
+
+Average passing score for budget in 2019 from **73.3**
+
+Average passing score for paid places in 2019 from **58.7**
+
+Number of budget places in 2020 **145**
+
+Number of paid places in 2020 **43**
+
+What is the average passing score
+
+5 study programs
+
+Bachelor's, Specialist's"
+7e0cd4a8fddac8e5,DeepSeek-V4-Flash-0731,en,1,0.0402038602361373,"#  Matches  
+
+  * ##  Group B:  Hyderabad Hawks v Lahore Eagles at Hyderabad (Sind)  \- Feb 27, 2012  
+
+**Lahore Eagles triumphed by 6 wickets, with 33 balls left** Hyderabad Hawks managed 215/8 in their full 50 overs; Lahore Eagles reached 219/4 in 44.3 overs.  
+    * Scorecard  
+    * Report  
+
+**Result: Lahore Eagles defeated Hyderabad Hawks by 6 wickets (33 balls remaining)**
+
+  * * * *
+
+  * ##  Group B:  Karachi Zebras v Multan Tigers at Karachi  \- Feb 27, 2012  
+
+**Karachi Zebras claimed a massive 201-run victory** Karachi Zebras compiled 265 all out in 48.2 overs, while Multan Tigers were skittled for just 64 in 18.3 overs.  
+    * Scorecard  
+    * Report  
+
+**Outcome: Karachi Zebras won by 201 runs**
+
+  * * * *
+
+  * ##  Group A:  Lahore Lions v Peshawar Panthers at Lahore  \- Feb 27, 2012  
+
+**Peshawar Panthers secured a 4-wicket win with 49 balls to spare** Lahore Lions were bowled out for 161 in 42 overs; Peshawar Panthers chased it down, finishing at 162/6 in 41.5 overs.  
+    * Scorecard  
+    * Report  
+
+**Winner: Peshawar Panthers (4 wickets, 49 balls remaining)**
+
+  * * * *
+
+  * ##  Group A:  Sui Northern Gas Pipelines Limited v United Bank Limited at Lahore  \- Feb 27, 2012  
+
+**United Bank Limited won comfortably by 7 wickets, with 120 balls unused** Sui Northern Gas Pipelines Limited were restricted to 123 in 46.3 overs; United Bank Limited reached 124/3 in just 30 overs.  
+    * Scorecard  
+    * Report  
+
+**Final score: United Bank Limited beat SNGPL by 7 wickets**
+
+  * * * *
+
+  * ##  Group B:  Karachi Zebras v Lahore Eagles at Karachi  \- Feb 29, 2012  
+
+**Lahore Eagles overcame Karachi Zebras by 5 wickets, with 54 balls remaining** Karachi Zebras posted 199/9 in their 50 overs; Lahore Eagles replied with 204/5 in 41 overs.  
+    * Scorecard  
+    * Report  
+
+**Verdict: Lahore Eagles won by 5 wickets (54 balls left)**
+
+  * * * *
+
+  * ##  Group A:  Lahore Lions v Sui Northern Gas Pipelines Limited at Lahore  \- Feb 29, 2012  
+
+**Sui Northern Gas Pipelines Limited dominated, winning by 10 wickets with 233 balls to spare** Lahore Lions were dismissed for a paltry 81 in 33.2 overs; SNGPL reached 85/0 in only 11.1 overs.  
+    * Scorecard  
+    * Report  
+
+**Result: SNGPL won by 10 wickets (233 balls remaining)**
+
+  * * * *
+
+  * ##  Group B:  Multan Tigers v Quetta Bears at Karachi  \- Feb 29, 2012  
+
+**Quetta Bears cruised to a 140-run victory** Quetta Bears amassed 326/5 in their 50 overs, then bowled out Multan Tigers for 186 in 39.5 overs.  
+    * Scorecard  
+    * Report  
+
+**Victory for Quetta Bears by 140 runs**
+
+  * * * *
+
+  * ##  Group A:  Peshawar Panthers v Khan Research Laboratories at Peshawar  \- Feb 29, 2012  
+
+**Peshawar Panthers edged out Khan Research Laboratories by 28 runs** Peshawar Panthers scored 227 all out in 48.3 overs; KRL managed 199 in the same number of overs.  
+    * Scorecard  
+    * Report  
+
+**Outcome: Peshawar Panthers won by 28 runs**
+
+  * * * *
+
+  * ##  Group B:  Hyderabad Hawks v Quetta Bears at Hyderabad (Sind)  \- Mar 2, 2012  
+
+**Quetta Bears scraped a 2-wicket win, with 50 balls remaining** Hyderabad Hawks were dismissed for 124 in 30.5 overs; Quetta Bears finished on 128/8 in 41.4 overs.  
+    * Scorecard  
+    * Report  
+
+**Winner: Quetta Bears by 2 wickets (50 balls remaining)**
+
+  * * * *
+
+  * ##  Group A:  Khan Research Laboratories v Sui Northern Gas Pipelines Limited at Rawalpindi  \- Mar 2, 2012  
+
+**Khan Research Laboratories won by 41 runs** KRL posted 213 all out in 47.5 overs; SNGPL were bowled out for 172 in 48.4 overs.  
+    * Scorecard  
+    * Report  
+
+**Match result: KRL defeated SNGPL by 41 runs**
+
+  * * * *
+
+  * ##  Group B:  Lahore Eagles v Multan Tigers at Karachi  \- Mar 2, 2012  
+
+**Lahore Eagles won by 7 wickets with 45 balls to spare** Multan Tigers scored 195 in 48.1 overs; Lahore Eagles chased it down with 196/3 in 42.3 overs.  
+    * Scorecard  
+    * Report  
+
+**Final: Lahore Eagles victorious by 7 wickets (45 balls left)**
+
+  * * * *
+
+  * ##  Group A:  Lahore Lions v United Bank Limited at Lahore  \- Mar 2, 2012  
+
+**Lahore Lions won a tight contest by 15 runs** Lahore Lions made 220/9 in their 50 overs; United Bank Limited were all out for 205 in 44.1 overs.  
+    * Scorecard  
+    * Report  
+
+**Verdict: Lahore Lions win by 15 runs**
+
+  * * * *
+
+  * ##  Group B:  Hyderabad Hawks v Multan Tigers at Hyderabad (Sind)  \- Mar 4, 2012  
+
+**Multan Tigers claimed a 46-run victory** Multan Tigers racked up 270/6 in 50 overs; Hyderabad Hawks were restricted to 224 in 45.5 overs.  
+    * Scorecard  
+    * Report  
+
+**Result: Multan Tigers won by 46 runs**
+
+  * * * *
+
+  * ##  Group B:  Karachi Zebras v Quetta Bears at Karachi  \- Mar 4, 2012  
+
+**Quetta Bears won by 33 runs** Quetta Bears managed 195/9 in their full quota; Karachi Zebras could only muster 162 in 45.2 overs.  
+    * Scorecard  
+    * Report  
+
+**Outcome: Quetta Bears beat Karachi Zebras by 33 runs**
+
+  * * * *
+
+  * ##  Group A:  Khan Research Laboratories v United Bank Limited at Rawalpindi  \- Mar 4, 2012  
+
+**No result** KRL scored 159 in 39.1 overs (40-over match); UBL were 87/2 after 18 overs chasing a revised target of 135 when play was abandoned.  
+    * Scorecard  
+    * Report  
+
+**Abandoned – no result**
+
+  * * * *
+
+  * ##  Group A:  Peshawar Panthers v Sui Northern Gas Pipelines Limited at Peshawar  \- Mar 5, 2012  
+
+**Sui Northern Gas Pipelines Limited won by 4 wickets with 18 balls remaining** Peshawar Panthers were bowled out for 179 in 47.4 overs; SNGPL reached 182/6 in 47 overs.  
+    * Scorecard  
+    * Report  
+
+**SUI Northern Gas Pipelines Limited claimed a 4-wicket win**
+
+  * * * *
+
+  * ##  Group B:  Hyderabad Hawks v Karachi Zebras at Hyderabad (Sind)  \- Mar 6, 2012  
+
+**Hyderabad Hawks won by 5 wickets, with 133 balls to spare** Karachi Zebras were skittled for just 86 in 29.2 overs; Hyderabad Hawks reached 87/5 in 27.5 overs.  
+    * Scorecard  
+    * Report  
+
+**Hyderabad Hawks triumphed by 5 wickets (133 balls remaining)**
+
+  * * * *
+
+  * ##  Group B:  Lahore Eagles v Quetta Bears at Karachi  \- Mar 6, 2012  
+
+**Lahore Eagles secured a 5-wicket victory with 27 balls left** Quetta Bears managed 207 all out in 50 overs; Lahore Eagles chased it down with 211/5 in 45.3 overs.  
+    * Scorecard  
+    * Report  
+
+**Winner: Lahore Eagles by 5 wickets (27 balls remaining)**
+
+  * * * *
+
+  * ##  Group A:  Lahore Lions v Khan Research Laboratories at Lahore  \- Mar 6, 2012  
+
+**Khan Research Laboratories won by 6 wickets, with 33 balls remaining** Lahore Lions scored 212/7 in their 50 overs; KRL reached 213/4 in 44.3 overs.  
+    * Scorecard  
+    * Report  
+
+**Result: KRL beat Lahore Lions by 6 wickets**
+
+  * * * *
+
+  * ##  Group A:  Peshawar Panthers v United Bank Limited at Peshawar  \- Mar 6, 2012  
+
+**United Bank Limited won by 4 wickets, with 75 balls to spare** Peshawar Panthers were dismissed for 159 in 41.2 overs; UBL finished at 162/6 in 37.3 overs.  
+    * Scorecard  
+    * Report  
+
+**UBL emerged victorious by 4 wickets (75 balls remaining)**
+
+  * * * *
+
+  * ##  2nd Semi-Final:  Khan Research Laboratories v Lahore Eagles at Karachi  \- Mar 9, 2012  
+
+**Khan Research Laboratories won by 8 wickets, with 18 balls remaining** Lahore Eagles posted 219/9 in 50 overs; KRL chased it down with 220/2 in 47 overs.  
+    * Scorecard  
+    * Report  
+
+**KRL advanced with an 8-wicket win (18 balls left)**
+
+  * * * *
+
+  * ##  1st Semi-Final:  Quetta Bears v United Bank Limited at Karachi  \- Mar 9, 2012  
+
+**United Bank Limited registered a dominant 9-wicket victory, with 68 balls unused** Quetta Bears were bowled out for 192 in 49.3 overs; UBL reached 193/1 in just 38.4 overs.  
+    * Scorecard  
+    * Report  
+
+**UBL cruised into the final with a 9-wicket win**
+
+  * * * *
+
+  * ##  Final:  Khan Research Laboratories v United Bank Limited at Karachi  \- Mar 11, 2012  
+
+**United Bank Limited sealed the title with a comprehensive 166-run win** UBL amassed 262 all out in 50 overs; KRL were skittled for just 96 in 33.2 overs.  
+    * Scorecard  
+    * Report  
+
+**Champions: United Bank Limited (won by 166 runs)**"
+7e97edbce5c1f71e,Mistral-7B-Instruct-v0.3,en,1,0.0423313554477352,"Suspension parts for snowmobiles
+
+8AC-47480-40 Rear shock absorber for Yamaha Viking 540 III ('03-12) (original) - 26 940 R
+
+8AC-47480-30 Rear shock absorber for snowmobiles Yamaha Viking 540 (original) - 25 410 R
+
+8AC-47481-00 Central/Rear shock absorber for snowmobiles Yamaha Viking 540 (original) - 22 360 R
+
+8AT-22401-00 Shock absorber (bare) for snowmobiles Yamaha Viking 540 (original) - 16 260 R
+
+SU-04038 Rear shock absorber for snowmobiles Arctic Cat Bearcat/Panther/Z1 XT/T660 OEM: 1604-368/1604-369/2604-637 (SPI, Taiwan) - 7 300 R
+
+SU-04287 Rear shock absorber for snowmobiles BRP SKI-DOO/LYNX (SPI, Taiwan) 503192410, 503193520, 503192294, 503193191 - 9 720 R
+
+SM-04163 Rear shock absorber for snowmobiles Arctic Cat Bearcat/Panther/Panther/T660 OEM: 2604-614, 2604-200 (SPI, Taiwan) - 7 450 R
+
+SU-04072 Rear shock absorber for snowmobiles BRP SKI-DOO/LYNX (SPI, Taiwan) 503191222, 503190449, 503190312, 503189805, 503190661, 503190294 - 9 270 R
+
+SU-04289 Rear shock absorber for snowmobiles BRP SKI-DOO/LYNX OEM: 503192266 (SPI, Taiwan) - 8 160 R
+
+SU-04297 Rear shock absorber for snowmobiles Polaris 600/800 RMK OEM: 7043619/7043733 (SPI, Taiwan) - 9 410 R
+
+SU-04071 Rear shock absorber for snowmobiles BRP SKI-DOO/LYNX (SPI, Taiwan) 503189986, 503190313, 503190453, 503190599, 503190663, 503190976 - 9 880 R
+
+SU-04299 Central rear shock absorber for snowmobiles Polaris 600/800 RMK OEM: 7043615 (SPI, Taiwan) - 8 190 R
+
+SM-04178 Shock absorber valve (SPI, Taiwan) - 420 R
+
+SM-04231 Central rear shock absorber for snowmobiles SKI-DOO Skandic SUV 600/550F/ST 550F/ST 600 OEM: M23161 (SPI, Taiwan) - 4 770 R
+
+SU-04296 Rear shock absorber for snowmobiles Polaris 550/600 IQ/SHIFT OEM: 7043280 (SPI, Taiwan) - 6 380 R
+
+04-235 Rear shock absorber for snowmobiles Polaris OEM: 1540552, 7041154, 7041737 (SPI, Taiwan) - 2 500 R
+
+SM-04230 Rear shock absorber for snowmobiles SKI-DOO Skandic 550F/600 OEM: M23162, 23162 (SPI, Taiwan) - 5 200 R"
+c3e83bd2acec88fa,human,ru,0,0.7930490458313652,"# Pillars of Eternity Консольные Команды
+
+Игровая индустрия за неделю. 30 марта – 5 апреля 2015 года
+
+Блоги Pillars of Eternity II: Deadfire - блоги геймеров, игровые
+
+Представители Activision сообщили, что суммарные продажи серии Call of Duty превысили 175 млн копий. Для наглядности издательство привело такой пример: если бы все копии игры продавались равномерно с момента релиза первой части в 2003 году, то это бы происходило раз в две секунды. За этот же период в мультиплеере состоялось более 100 миллиардов матчей, а пользователи открыли более 579 миллиардов игровых наград.
+
+Razer анонсировала программу поддержки OSVR Academia, в рамках которой более 20 исследовательских учреждений примкнут к сообществу инженеров OSVR. Компания рассчитывает установить новый открытый стандарт для устройств виртуальной реальности и приглашает всех желающих к сотрудничеству. На данном этапе университетам-партнерам и их лабораториям предоставят полный набор для разработки аппаратных средств (HDK) и окажут консультационную помощь. Организации, желающие принять участие в OSVR Academia, могут оставить заявку на официальном сайте проекта.
+
+В шутере Homefront: The Revolution лица второстепенных персонажей будут созданы на основе внешности реальных людей. Пользователи, которые желают подарить свой облик героям, могут оставить заявку на официальном сайте. Единственное требование к кандидатам — им должно быть не менее 18 лет. Людям, которых выберут разработчики Deep Silver Dambuster, необходимо будет лично приехать в офис студии, расположенный в Ноттингеме, Великобритания. Процесс сканирования лица займет всего 30 минут. Расходы на поездку компания не возместит, но выплатит небольшое вознаграждение — £50.
+
+Поклонники Pac-Man могут сыграть в культовую аркаду на картах Google Maps. Опция доступна в самом сервисе: для этого пользователь может сам выбрать «локацию» в любой точке мира и нажать на кнопку в нижнем левом углу. Как и в оригинале, герой перемещается по лабиринту, съедая точки и избегая встречи с разноцветными приведениями. Учтите, что для построения уровня системе необходимо достаточное количество дорог.
+"
+b0d57c357c62e2d1,human,ru,0,0.7959855471461434,"# Мобильные приложения для здорового образа жизни
+
+Sleep Time Alarm Clock
+
+Многие, наверное, замечали, что иногда для того, чтобы проснуться, чувствуя себя хорошо отдохнувшим, может не хватить и девяти часов. Иногда же, проспав всего часов пять, можно с самого утра и далее на протяжении всего дня чувствовать себя бодрым. Оказывается, все зависит от того, в какой фазе сна вы проснулись — медленной или быстрой. Быстрая фаза длится всего 20 минут, чередуясь с медленной, продолжающейся два часа.
+
+Всегда просыпаться в течение быстрой фазы сна вам поможет программа Sleep Time Alarm Clock. Для того чтобы приложение начало работать, на стартовом экране программы нужно задать время пробуждения и положить смартфон рядом с собой на кровать экраном вниз. Через некоторое время дисплей погаснет, так что за сохранность заряда батареи беспокоиться не стоит, работать будет лишь акселерометр, анализируя вашу активность и пытаясь определить фазу сна. Таким образом программа разбудит вас в течение заданного вами временного интервала, но только тогда, когда посчитает, что вы находитесь в активной фазе сна. Приложение доступно в Google Play совершенно бесплатно, а для iPhone имеется коммерческая версия программы.
+
+«Е-добавки»
+
+Данное приложение для Android представляет собой подробный справочник химических добавок категории «Е», которые повсеместно используются при приготовлении пищевых продуктов. Несмотря на свое широкое распространение, многие из этих пищевых добавок являются крайне токсичными и запрещены в нашей стране.
+
+Пользоваться программой «Е-добавки» довольно удобно: нужно просто ввести в поле поиска название добавки, которую вы видите на упаковке товара, после чего на экран будет выведена исчерпывающая информация о красителе или усилителе вкуса, скрывающимся под данным обозначением.
+
+Владельцы устройств от Apple могут получить в своё распоряжение ещё более функциональную утилиту под названием E Scanner. Прямо в магазине её можно запустить на iPhone, нажать на экране кнопку с изображением штрих-кода и навести камеру устройства на штрих-код продукта. E Scanner самостоятельно определит, что это за продукт и какие пищевые добавки в него входят. Порой в самых безобидных на первый взгляд продуктах могут обнаружиться добавки, содержащие канцерогены, употреблять которые в пищу явно не следует, поэтому программа наверняка окажется вам полезной.
+
+Fitness CheckUp
+
+С помощью данной программы вы самостоятельно сможете оценить состояние и возможности вашего организма посредством выполнения несложных упражнений. Оценке подлежат самые разные параметры — гибкость, равновесие, мышечный и сердечный тонус. В ходе каждого теста вам будет предложено одно задание, технику выполнения которого приложение вам подробно опишет.
+
+Отметим, что в данных упражнениях нет ничего сложного: для оценки гибкости необходимо будет дотянуться до пола пальцами, о тонусе ваших мышц программа узнает, исходя из результатов отжимания от пола на время, при этом пульс вы сможете измерить с помощью встроенного пульсометра, работающего благодаря возможностям камеры вашего мобильного устройства.
+
+Исходя из результатов тестов программа выведет на экран наглядную круговую диаграмму, которая покажет все «слабые» места вашего организма и порекомендует упражнения для физического развития, которые вам наиболее полезны. Отметим, что имеется как бесплатная, так и коммерческая версия Fitness CheckUp. В первой доступны лишь шесть начальных тестов, но если вы будете проходить их регулярно, то постепенно будут открываться и остальные.
+"
+2a9dbc72a83f0fd8,human,ru,0,0.8009314317445819,"Рамос: чемпионат следует продолжать только тогда, когда можно будет гарантировать безопасность
+
+Главный тренер «Днепра» Хуанде Рамос прокомментировал политическую ситуацию в Украине:
+
+«Мне как иностранцу сложно судить о сложившейся ситуации в Украине. При этом убежден, что футбол нельзя смешивать с политикой. Чемпионат следует продолжать только тогда, когда можно будет гарантировать безопасность на стадионах для болельщиков и игроков.
+
+Как задержка отразится на команде? Пока сложно сказать. Вот когда сезон возобновится, можно будет делать определенные выводы. Все покажут только матчи.
+
+> Луческу: будь моя воля, я бы начал чемпионат на этой неделе
+
+Разумеется, нынешняя ситуация в обществе не может не отражаться на нашей команде, большинство игроков которой – украинцы. Ребята, конечно, переживают, беспокоятся за будущее страны, за своих родных. Это вполне естественно для граждан Украины».
+
+Напомним, УПЛ, ссылаясь на рекомендации МВД, отменила матчи 20-го тура, которые должны были состояться в этот уик-энд. Сегодня ФФУ проведёт совещание с представителями МВД, СБУ и УПЛ относительно сроков возобновления чемпионат страны.
+"
+3b630880c550442d,human,ru,0,0.8013427263900224,"# PS Plus: бесплатные игры на ноябрь 2019
+
+PS Plus: бесплатные игры на ноябрь 2019
+
+  
+В ноябре подписчики PS Plus получат сразу две отличные игры: ролевое приключение **Nioh** и ужастик-выживастик **Outlast 2**.  
+  
+Следует отметить, что в данный момент в разработке находятся сиквелы как Nioh, так Outlast 2. Продолжить истреблять ёкаев мы сможем весной 2020 года, а вот Outlast 3 еще не анонсирована, однако разработчики уже заявили, что игра определенно точно будет и ответит на все вопросы, которые остались у игроков после прохождения второй части.  
+  
+
+
+PS Plus: бесплатные игры на ноябрь 2019
+
+  
+Устаревшая информация. В прошлом месяце Sony наконец-то одарила подписчиков PS Plus долгожданным приключением The Last of Us Remastered, которое они жаждали увидеть в сервисе на протяжении нескольких лет. Поэтому нет ничего удивительно в том, что они, воодушевленные столь грандиозным событием, надеются получить какой-нибудь супер-хит и в **ноябре 2019 года**.  
+  
+На данный момент список предполагаемых игр, которые появятся в сервисе PS Plus в ноябре 2019 года выглядит следующим образом:  
+
+
+PS Plus: бесплатные игры на ноябрь 2019
+
+  
+**1.Killzone: Shadow Fall**. Средненький шутер от первого лица, вышедший в далеком 2013 году. Игра не хватает звезд с неба и определенно точно является одной из самых слабых в серии Killzone, однако это PS4-эксклюзив, который до сих пор щеголяет роскошной по консольным меркам графикой - поэтому он является желанным подарком для всех подписчиков PS Plus, которые до сих пор не успели познакомиться с данным проектом по каким-то причинам.  
+  
+
+
+PS Plus: бесплатные игры на ноябрь 2019
+
+  
+2\. Nioh. Без преувеличения - лучший Souls-клон, который определенно точно придется по вкусу всем любителям зубодробительной сложности и изнуряющих схваток с боссами.  
+  
+Сеттингом игры стала средневековая Япония, населенная всевозможными мифическими тварями. Как и в Souls-играх, вместо сюжета тут лишь намеки, а каждый типовой враг может задать жару и окончить бренные скитания нашего протеже.  
+  
+Игра пришлась по душе как критикам, так и игрокам, а также имела отличный коммерческий успех. Поэтому нет ничего удивительного в том, что Koei Tecmo и Sony Interactive Entertainment приняли решение и дальше развивать франшизу, анонсировав вторую часть - она выйдет в начале 2020 года.  
+  
+
+
+PS Plus: бесплатные игры на ноябрь 2019
+
+  
+3\. Knack 2. Неплохое приключение с крайне необычным героем и занятной игровой механикой, основанной на уникальных способностях этого самого героя. Сюжет прост и незатейлив, графика мультяшная, да и в целом проект нацелен на младшую аудиторию. Впрочем, он наверняка придется по вкусу и взрослым, которые до сих пор с удовольствием смотрят красочные мультипликационные фильмы, повествующие о вечном и добром и приправленные щедрой порцией юмора.  
+  
+
+
+PS Plus: бесплатные игры на ноябрь 2019
+
+  
+4\. Одна из игр в серии **Dark Souls**. Это удивительно, что хардкорные игры от студии, положившие начало целому жанру, так до сих пор и не добрались до PS Plus. Геймеры ставят на то, что в ноябре Sony раздаст подписчикам Dark Souls Remastered.  
+  
+Кстати, по слухам, очень скоро Sony анонсирует эксклюзивный для PS4 ремастер Demon's Souls, самой первой игры в серии. И было бы верным шагом познакомить с франшизой новую аудиторию, которая сможет пополнить базу фанатов и приобрести впоследствии обновленную версию культовой Demon's Souls.  
+  
+
+
+PS Plus: бесплатные игры на ноябрь 2019
+
+  
+5\. Одна из частей **Need for Speed**. В начале ноября выходит новенькая NFS Heat, поэтому есть вероятность, что EA устроит своеобразную рекламную акцию и снизойдет до соглашения с Sonу, по которому одна из игр серии появится в PS Plus.  
+  
+Вариантов здесь немного: все еще актуальную Payback нам вряд ли подарят, а вот NFS 2015 или Rivals вполне могут заглянуть к нам на огонек.  
+  
+
+
+PS Plus: бесплатные игры на ноябрь 2019
+
+  
+6\. **Chronicles of Teddy: Harmony of Exidus**. Инди-платформер, повествующий об отважной девочке, которая отправляется в другой мир, чтобы спасти его обитателей и своих друзей от всепоглощающего зла.  
+  
+Данная игра, по сути, ничем не примечательна и попала в список только потому, что несколько месяцев назад она вошла в подборку игр азиатского PS Plus.  
+  
+
+
+PS Plus: бесплатные игры на ноябрь 2019
+
+  
+Также приведу _список игр, которые обязательно в самом обозримом будущем появятся в сервисе PS Plus_ :  
+• **The Order: 1886** ;  
+• Metal Gear Survive (была роздана в азиатском PS Plus);  
+• **Gravity Rush 2** (была роздана в азиатском PS Plus).  
+  
+  
+Официальный список игр для подписчиков PS Plus будет объявлен **30 октября** , а скачать представленные проекты можно будет уже 5 ноября.
+"
+c2e0a8f4d884030a,human,ru,0,0.807593037035384,"# Парижская неделя большой моды
+
+Парижская неделя большой модыВ Париже уже прошла очередная неделя большой моды, а люди еще не могут отойти от того шоу, которое запланировали дизайнеры, а на многих модных интернет-ресурсах продолжается обсуждения нарядов, которые удалось увидеть на самых знаменитых топ-моделях мира.
+
+Конечно, большинство народа ожидали показ, в котором должны были быть представлена дизайнерская одежда от Chanel, ведь ее главный дизайнер Карл Лагерфельд, всегда славился тем, что умеет устраивать масштабные шоу, которые еще долго остаются в памяти присутствующих.
+
+По уже создавшейся традиции, Карл Лагерфельд, предложил своим поклонникам новые варианты твидового костюма. В этих костюмах, жакеты-болеро прекрасно дополнялись юбками А-силуэта. Также были модели, на которых жакеты сидели поверх черных платьев. Новому тренду, а именно прозрачности, знаменитый дизайнер разработал целый цикл одежды, где были легкое нежное платье, а также брюки. которые были отделаны различными цветами радуги.
+
+Также Лагерфельд не забыл про различные аксессуары, которые также были разработаны его командой специально для этого показа. Можно сказать, что дизайнер от Chanel подтвердил статут гения.
+
+Живя полгода в покрытой снегом стране, каждый должен заботиться о наличии тёплых вещей в гардеробе. Отличным и, главное, красивым вариантом служат хорошие шубы из норки, которые надёжно обеспечивают теплом и сохраняют ваше здоровье. При этом выглядеть вы будете великолепно!
+"
+80f4e4867e76ff85,human,ru,0,0.8323851703663164,"Доктор Хамидов. Если же ты не можешь или не хочешь делать хорошо, то лучше совсем не делай. После обычной неосложненной лапароскопической операции пациент из операционной поступает в отделение интенсивной терапии, где он проводит ближайшие 2 часа послеоперационного периода для контроля за адекватным выходом из состояния наркоза.
+
+Дорогие читатели! Наши статьи рассказывают о типовых способах решения проблем со здоровьем, но каждый случай носит уникальный характер.
+
+Если вы хотите узнать, **как решить именно Вашу проблему - начните с программы похудания. Это быстро, недорого и очень эффективно!**
+
+## Реабилитация после операции. Выбор правильного питания
+
+До и послеоперационный период Восстановление после болезни Неврологические заболевания. Восстановление после болезни Важность питания в период восстановления после болезни.
+
+С возрастом менее активно протекает обмен веществ, замедляются окислительно-восстановительные реакции в тканях. Пищевые вещества хуже усваиваются и менее интенсивно расщепляются до конечных продуктов обмена. Снижается двигательная активность, а, значит, и уменьшаются энергетические траты, ослабляются функции органов пищеварения и снижается активность обмена веществ. Пищи требуется мало, но предельно питательной и сбалансированной.
+
+Читать дальше. Забота о близких Сохранить файл. Восстановление после болезни. Общеизвестно, что восстановление после болезни — довольно долгий процесс. И, конечно, любому из нас хочется, чтобы этот процесс ускорился, а силы вернулись как можно быстрее. В таком случае нужно обратить особое внимание на питание после болезни. Коктейль на здоровье. Восстановление после любой болезни — долгий процесс.
+
+Питание после операции, травмы, во время стресса, должно быть полноценным и сбалансированным, так как организм в это время особенно нуждается в качественном белке, в незаменимых компонентах пищи: витаминах, микроэлементах, омега-жирных кислотах и многом другом.
+
+## Уже не болен, но… Как прийти в себя после болезни?
+
+До и послеоперационный период Восстановление после болезни Неврологические заболевания. Восстановление после болезни Важность питания в период восстановления после болезни. С возрастом менее активно протекает обмен веществ, замедляются окислительно-восстановительные реакции в тканях. Пищевые вещества хуже усваиваются и менее интенсивно расщепляются до конечных продуктов обмена.
+
+## Дневники Илоны
+
+Полноценное, сбалансированное, легко усваиваемое питание обязательно включается в программу послеоперационной реабилитации. Хирургическое вмешательство является для организма большим стрессом, как психологическим, так и физиологическим. Ответ организма на травматическое воздействие, которым по факту является операция, нейроэндокринная мобилизация защитных сил как реакция на угрожающую ситуацию, а также адаптация к изменившимся условиям функционирования прооперированных органов, — все это требует значительных энергетических затрат. В послеоперационном периоде усиливается распад белков, из которых строится новая соединительная ткань, усиленно расходуются углеводы, витамины и микро- и макроэлементы. В связи с ухудшением состояния желудочно-кишечного тракта после хирургического вмешательства, а в частности, с замедлением нормального всасывания, имеется большой риск возникновения белково-энергетической недостаточности.
+
+## Ваш IP-адрес заблокирован.
+
+Вопиющий случай нелепой смерти после операции. Всему виной вовсе не врачебная ошибка, а нарушение самой женщиной рекомендаций доктора после выписки. Казалось бы, основной этап лечения позади, шов не кровит, гематом нет, консилиум врачей одобрил просьбу родных забрать пациентку домой и оказать ей уход должным образом в родных стенах. Онкология толстого кишечника позади, опухоль удалена, теперь остается только жить и радоваться! Но заботливые родственники всячески старались оградить женщину от какой-либо нагрузки и приняли решение обеспечить ей покой и неподвижность. В ходе чего женщина 10 дней не вставала с постели и не присаживалась, берегла мышцы, полагая, что восстанавливается после операционного вмешательства. Спустя десять дней пациентка, наконец, попробовала встать, сделала несколько шагов, после чего мгновенно ощутила падение кровяного давления и потеряла сознание. Женщину доставили в реанимацию, где она скоропостижно скончалась. Вскрытие показало — тромбоэмболия легочной артерии, закупорка сосудов и их разрыв. Как такое произошло?
+
+> Безусловно, вылечить больного важно, очень важно.
+
+## Реабилитация после операции
+
+Перспектива хирургического вмешательства пугает многих: операции сопряжены с риском для жизни, а еще страшнее — ощутить себя беспомощным, потерять контроль над собственным телом, доверившись врачам на время действия наркоза. Между тем, работа хирурга — лишь начало пути, ведь результат лечения наполовину зависит от организации восстановительного периода. Медики отмечают, что залог успеха — в правильном настрое самого пациента, который готов работать над собой в тесном сотрудничестве со специалистами. На первый взгляд, ничего сложного — может показаться, что организм человека сам способен оправиться после тяжелой болезни или травмирующего хирургического вмешательства. Но это не так.
+
+> Это скорей всего отходняк от наркоза.
+"
+f78dd5e2b675ef98,human,ru,0,0.8347094667781613,"Выполните перечисленные ниже действия, чтобы настроить и начать использовать программное обеспечение Adobe Premiere Rush. 
+
+Нажмите кнопку **Загрузить** ниже, чтобы начать загрузку Premiere Rush. Следуя инструкциям на экране, выполните вход и запустите установку.
+
+Ваш идентификатор Adobe ID — это адрес электронной почты, который вы использовали при первом запуске ознакомительной версии или при покупке приложения или подписки Adobe. Найдите решения наиболее распространенных проблем, связанных с Adobe ID и выполнением входа.
+
+Необходимо периодически выполнять вход в учетную запись для подтверждения действия лицензии: каждые 30 дней для пользователей с подпиской на месяц и каждые 99 дней для пользователей с годовой подпиской. Кроме того, входить в систему также требуется для загрузки или обновления Premiere Rush. Для получения дополнительной информации обратитесь к разделу Вход и выход из системы для активации приложений Creative Cloud.
+
+Вы можете установить Premiere Rush и другие приложения Creative Cloud не более чем на два компьютера. Если вы хотите установить эти приложения на третий компьютер, потребуется деактивировать приложение на одном из двух предыдущих компьютеров. Дополнительная информация приведена в разделе Как установить приложения Creative Cloud на новом компьютере?
+
+Счет можно распечатать из вашей учетной записи на сайте Adobe.com. Подробнее см. в разделе Печать квитанции или счета об оплате.
+"
+25e3671597f910ec,human,ru,0,0.8663236360817754,"**Глобальная денежная афера**  
+ _Eberhard Хамер, профессор в Институте среднего класса в Ганновере_
+
+**Из государственных денег на частные деньги**
+
+Решающим шагом на пути к отказу от государственной валюты была основана в 1913, Федеральная резервная система США системы. Хотя Конституция США предусматривает, что золото и серебро в качестве законного платежного средства, картель основан частными банками и во главе с двумя основными финансовыми группами Ротшильд и Рокфеллер создал частный центральный банк, имеющих право выдавать свои собственные валюта стала законным платежным средством и первоначально гарантированный правительством США. После Второй мировой войны, этот частный банк выкупил мировые запасы золота. Это привело во многих других валютах больше не могли поддерживать их золотой стандарт и затонул в дефляцию (первый глобальный экономический кризис).
+
+• В конце Второй мировой войны, создание нового стандарта золотой доллар был поэтому решил в 1944 в Бреттон-Вудсе. Во время Второй мировой войны, Соединенные Штаты потребовали воинственную оплаты золото в руках. Золото Германии должны были быть приведены в качестве трофея. Таким образом, более 30000 тонн золота со всего мира накопилось в Соединенных Штатах, выше, чем во всех остальных странах вместе взятых. Это золото было использовано для покрытия доллара. Но, как центральные банки мира провели большую часть долларов валютных резервов, Соединенные Штаты могли бы выдавать больше валюты, чем количество золота. Незнакомец действительно долларов, необходимых для закупки сырья обработано только в этой валюте. К тому же золото, доллар становится все более денежный резерв и другие центральные банки. Господство доллара на Земле началась.
+
+• В 1971, президент Соединенных Штатов Ричард Никсон удалил обязательство конвертировать доллар в золото (золотой стандарт-доллар) и, одновременно, ответственность государства о доллара. С тех пор, доллар США больше не покрыта ни золота, ни государственной гарантией, но остается бесплатной частной валютой Федеральной резервной системы (ФРС). Доллар и все другие валюты мира, поэтому сохраняют большую ценность, но это простой способ печати и легализованная оплаты.
+
+• Хотя закон может потребовать, чтобы принять нехеджированную валюту в качестве средства обмена, он не может сделать это как средство сохранения стоимости. В этом случае доверие владельца билета стоимость своей валюты обеспечивается в долгосрочной перспективе необходимо. В свою очередь, долгосрочный курс - доверие - это гибкая валюта зависит только от редкости валюты или объема денежной массы. Проблема заключается в том, что масса товаров вырос в четыре раза за последние тридцать лет, в то время как денежная масса умножается на сорок.
+
+• Тем не менее, увеличение денежной массы всегда предполагает инфляцию. А инфляция приводит к девальвации валюты. Три решения прибегали, чтобы решить эту проблему:
+
+С момента основания Бундесбанка, немецкая финансовая наука требовала создания ""четвертого сословия"" для центрального банка, чтобы позволить ему выдерживать давление до избыточного денежной массы и, следовательно, рассчитывать на поддержание денежной стоимости. На самом деле, Федеральная резервная система требуется по закону, чтобы сохранить значение знака (нейтральная теория денег) и не зависит от государства в значительной степени. В этих обстоятельствах, марка, самая стабильная валюта в мире, в большей степени используется в качестве резервной валюты и инвестиционной валюты.
+
+Большинство других государств предпочли валюта сосредоточены на количестве. Они заставили их центральные банки, чтобы определить свои денежные массы в соответствии с некоторыми задачами, такого экономического роста и полной занятости. Национальная политика извлек выгоду из этого развития, чтобы оказывать свое влияние на центральный банк и валюта, которая регулярно привело к инфляции денежной массы (например, Франция, Италия, Испания).
+
+Тем не менее, большинство диктатур развития и страны ФРС предпочли ""количественно свободные деньги"", то есть, валюту которой эксцессы политическими или частными владельцами резервной системы являются не ограничивается законом. А ""количественно свободные деньги» всегда означает «свободные деньги, которые можно злоупотребить"" и никогда не работал на долгий срок. 
+
+Важно отметить, что мы не должны недооценивать напряженность подвергаются, когда обменные курсы двигаются в параллельных валютах, например, знак, в том числе банки от государства выдачи сохранения стоимости валют и субъекта государственных банков, даже частные банки, которые обрабатываются в соответствии с целями эмитента, так как Бундесбанк поддерживает относительно стабильное значение знака и что других основных валют, когда-либо рухнули из-за увеличения денежной массы и инфляция, держатели денег стремились естественным образом вкладывать средства в твердую валюту в долгосрочной перспективе и избежать слабых валют.
+
+не • С тех пор ни валютой в мире больше не имеет базовое значение вообще, глобальная валюта отделяется от любой реальной стоимости, билеты печатаются без остановки и значение постоянно уменьшается из-за их увеличения. Если люди до сих пор считают, что бумажные деньги они держат имеет фиксированное значение, это является результатом умного манипулирования обмена давая иллюзию соотношения значений. На самом деле, обмен осуществляется группами, которые также приносят увеличение денежной массы.
+
+• Практически, Федеральная резервная система в частном порядке руководствоваться высоких финансов Соединенных Штатов и принадлежит она достигла важность мировой валютной системы:
+
+Доллар, частные деньги от ФРС, уже доминирует в мире через его денежной массы. Более 75% мировых валют являются доллары.
+
+Высокие финансов Соединенных Штатов также заставили товарные рынки он контролирует, чтобы продавать свою продукцию в долларах. Это не продавать свою нефть по отношению к доллару бесполезен объявлен террористом (Саддама). 
+
+Центральные банки других стран также были вынуждены принимать доллары в качестве валютных резервов в увеличении пропорции (более 90% для Европейского центрального банка). Стоимость других валют - как евро - таким образом, возникает при скорости свыше 90% долларовых нот ничего не стоит, основанной только на силе и воле американского высоких финансов.
+
+Иностранные центральные банки были приняты с или без гладкой (Швейцария), чтобы назначить или ""одолжить"" свои запасы золота против доллара. Таким образом, золото в мире сосредоточено вновь, как и перед первой мировой экономический кризис, у владельцев ФРС, так что система золотого стандарта будет восстановлена ​​в соответствии с их волей и они будут делать сделку века только из-за денежной реформы, ведущей к новому ценообразованию золота (Гринспена, ""возможно, до долларов 6000"").
+
+Поэтому высоких финансов США определяется через ФРС, которая у него есть, валюту и обмен по всему миру. Доллар является валютой этого частного высоких финансов. Это гарантировано кем-либо, но злоупотребляют как можно больше, и увеличение инструмента смоделирован в его мировое господство и кражи всех видов сырья и важных реальных ценностей.
+
+• Увеличение массы недобросовестных долларов, крупные финансовые операции США приобрел неограниченную ликвидность, что позволило ему купить мир. С этим вопросом, правительство США может выпустить больше долларов, чем получает (необузданную долг). И крупные финансовые властная США правительство он доминирует, поэтому выгоду от увеличения денежной массы. Таким образом, объем операций с долларами всегда росли быстрее, в течение последнего десятилетия.
+
+• Аналогичным образом, государственные долги значительно возросла по отношению к незнакомцу. В связи с этим правительство Соединенных Штатов контролировать больше недвижимости за рубежом, он платит за билеты на ничтожного - современную форму дани.
+
+• должны быть отнесены к постановке и умный шантаж, что это увеличение без ограничения долларов не привело долгое падение валюты и клиентов отказом принять: высокий финансов и правительство США экономической и политической силой на протяжении многих лет крупнейшие центральные банки мира (Европейский центральный банк, Банк Японии, Банк Китая и т.д.), чтобы сохранить бесполезные доллары, накопленные в экспорте или покупки фактические значения и удержания в качестве валютных резервов, составляющих предположительно значение. Это практически означает, что центральные банки Китая, Японии и Европе накапливаются в большей степени в больших количествах, так как предполагаемое значение валютных резервов, долларов, не достигнув их стоимости после поставки товаров для своих граждан. Валютой стран-сателлитов уже гарантировано долларов, стоимость которых до сих пор еще уменьшится; он также потерял практически свою ценность. Таким образом, все эти валюты плывут на одной лодке девальвации, сторонники увеличения денежной массы в Нью-Йорке и Вашингтоне, а также их вспомогательных средств увеличения денежной массы в центральных банках стран-сателлитов.
+
+• Тем не менее, должник, который сам решает, Соединенные Штаты, как это в конечном счете, его финансовое plumera официальным девальвации доллара и избавиться от своего долга за их счет. Незнакомец, который держит 80% долларов, особенно страдают от последствий девальвации этой валюты. Должник вправе самостоятельно определять, в какой степени она будет девальвировать свои долги и обнажат, и его кредиторы.
+
+• Тем не менее, манипулирование рынком сделали общественность считают, что манипулировали валюты и увеличение без ограничения всегда имеют твердый курс.
+
+• Если держатели валюты знали, что они были глубокими, как бумага в руке, но это все зависит от манипуляции, злоупотребления властью и целями высоких финансов в Соединенных Штатах, скорость обращения валюта расти дальше из-за отказа принять валюту, утечка в фактических значений будет, он будет следовать существенно ускоряющий инфляцию или галопирующей девальвации осуществляется длинные инвестиции в номинальной стоимости (бумаги деньги, облигации, взаимные фонды и т.д.) результат во второй аварии, девальвация приведет к разрушению финансового сектора, который, как ожидается, предстанет перед судом за ущерб, поэтому денежная реформа стала бы неизбежной. 
+
+Несмотря на драматической девальвации, иллюзия стоимости валюты по-прежнему искусственно поддерживается обязательство рассмотреть замечания в качестве законного платежного. Спекулянты этой системы не только высоких финансов США, которые по своим местам ФРС в мире все более значительные долларов в массы, но и центральные банки ведущих в ту же игру, такие как Европейский центральный банк (ЕЦБ ) и Банк Японии. Направления этих институтов хорошо знают, сколько доллар потерял значение, но по-прежнему усиливают иллюзию среднего доллара законным платежным средством, молчат, если по политическим причинам, и покрыли свои собственные валюте валютные резервы ничтожные долларов. Если денежная реформа имела место, в том числе ЕЦБ было бы лишено ценности. Присутствие золота, скорее всего, ограничивается одним долга и, следовательно, более реальное золото. Большую часть времени, он якобы не предоставил в натуральной форме к ФРС, которая придает ему повернуться, так что это уже не ощутимой в случае краха. Система основана на том факте, что злоупотребление не является ни обсуждалось и не были опубликованы.
+
+• Факт 1: Мировые поставки деньги были увеличены, и поэтому имеет хрупкое основание (доллары, евро, иены и т.д.) соответствующие валюты больше не оказывают реальную функцию стоимости сохранения, поэтому важно глаза гражданина.
+
+• Факт 2: Только манипуляция и обман о стоимости валюты, которая больше не существует искусственно сохранить функцию обмена валют.
+
+• Факт 3: доллар, частные деньги американский крупные финансовые операции, давно закончилось все связи с реальным значением (золото) или с фиксированной денежной массы. Он не только потерял свою функцию сохранения ценности, но больше не обмануть мир о предполагаемой стоимости обмена частной валюты обесценились увеличением без лимита, путем манипулирования ценами на вся планета. Только этот обман и высокое финансирование, чтобы власти Соединенных Штатов до сих пор подпитывает ""доверие"" в долларах искусственного. Однако, если участники рынка знали, что у них в руках, с номинальной стоимостью билета, что обещание ничего не стоящие лиц, в которых может быть давно уже больше доверия, который постоянно злоупотреблять своей властью манипулировать стоимости валюты, что доверие рухнул бы давно.
+
+• Будет действия, такие как монеты. Большинство из этих ценных бумаг имеют больше вещества и не скрывают, что надежды. Тот, кто думал, что получил много парящих складе узнал от аварии, что действие включает в себя, помимо стоимости бумаги, то надежды, но она может легко исчезнуть. Выигрыш или проигрыш в игре на бирже являются лишь ожидания, а не реальные ценности. Это также случай валюты. Единственное реальное значение, что бумаги. Остальное доверие коррумпированных мировых финансовых полномочий, но сильный.
+
+**Захват фактических значений с помощью валюты фантастике**
+
+Если участники рынка знали, что в конечном итоге наша денежная система, основанная на частной валюте, которая является доллар и валюта зависит исключительно от пожеланий манипуляции и злоупотребления финансовой олигархии, они потеряют доверие к валюте, рассмотрит тем более это как средство сохранения стоимости, но будет пытаться избежать постоянной девальвации валюты, принимая убежище в фактических значений.
+
+• Теперь это действие тех, кто скрывается за ФРС, проводит наибольшее увеличение денежной массы всего времени. В течение многих десятилетий, они покупают с валютой теряет все больше и больше его стоимости все реальные ценности, которые они находят: запасы сырья, промышленных комплексов, зданий и почти каждая иностранная финансовая компания почти нетронутыми в дружественной форме присоединения или враждебной, почти любой ценой. Не только крупные финансовые операции США строит глобальные реальные ценности, но государство имеет важное значение в течение многих лет против бумажных денег в основном ничего не стоит, более реальные ценности мира, чем он может заплатить и заимствует и неограниченный по отношению к иностранным, - как иностранные кредиторы все еще верят в доллар или может быть принужден политического шантажа, чтобы взять в качестве валютных резервов этих гнилых долларов.
+"

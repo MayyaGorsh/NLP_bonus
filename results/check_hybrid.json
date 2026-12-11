@@ -1,0 +1,8 @@
+{
+  "default": "hybrid",
+  "seconds_3000": 618.57,
+  "peak_mib": 720,
+  "max_diff": 8.9406968009631e-09,
+  "repeats": 80,
+  "head_sha256": "1473cdb3dd28f8e464492524fc990745cf09323a55bab1a98a9c7d6180fd004b"
+}

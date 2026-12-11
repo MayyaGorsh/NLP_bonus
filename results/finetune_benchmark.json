@@ -1,0 +1,13 @@
+{
+  "n": 3000,
+  "seed": 42,
+  "seconds": 1618.38,
+  "peak_mib": 1860,
+  "within_limit": true,
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "python": "3.10.2",
+  "sample": 20,
+  "compared_with_batch": 14,
+  "max_repeat_difference": 0.0,
+  "sample_kaggle_difference": 0.00028795003890988435
+}
